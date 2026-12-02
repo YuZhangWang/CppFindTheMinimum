@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/02FindTheMinimum` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppFindTheMinimum`](https://github.com/YuZhangWang/CppFindTheMinimum) |
-| 配套博客 | [Find The Minimum](https://yuzhang.wang/project-cpp-find-the-minimum/) |
+| 配套博客 | [Find The Minimum](https://yuzhang.wang/198-cpp-find-the-minimum/) |
 
 ## 目录结构
 
@@ -134,7 +134,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Find The Minimum](https://yuzhang.wang/project-cpp-find-the-minimum/)
+- 博客文章：[Find The Minimum](https://yuzhang.wang/198-cpp-find-the-minimum/)
 - GitHub 仓库：[CppFindTheMinimum](https://github.com/YuZhangWang/CppFindTheMinimum)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
